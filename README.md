@@ -52,7 +52,9 @@ Edit `assets/data/creatures.json`. No code change needed:
 }
 ```
 
-`type` and `element` are `FIRE`, `WATER`, `LEAF`, or `NEUTRAL`. `difficulty` is `EASY`, `MEDIUM`, or `HARD`; it is optional and defaults to `EASY` when missing or unrecognised. `category` is `QUICK`, `HEAVY`, `HEAL`, or `STATUS`. A creature with no valid moves is given a fallback Tackle, so the loader never yields an unusable creature.
+`type` and `element` are `FIRE`, `WATER`, `LEAF`, or `NEUTRAL`. `difficulty` is `EASY`, `MEDIUM`, or `HARD`; it is optional and defaults to `EASY` when missing or unrecognised. `category` is `QUICK`, `HEAVY`, `HEAL`, or `STATUS`.
+
+Two fields are forgiving and the rest are not, so it is worth knowing which is which. An unrecognised `difficulty` logs an error and falls back to `EASY`, and a creature whose `moves` array is missing or empty is given a fallback Tackle. Everything else is unguarded: an unrecognised `category` or `element`, or a missing `name`, `type`, or `maxHP`, throws out of the whole loop into a single method-level catch. That logs and returns the creatures parsed **so far**, so one malformed entry silently truncates the roster rather than being skipped. If creatures go missing after an edit, check the log before assuming the file is fine.
 
 ## Known gaps
 
