@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Slime Sprout",
+    "type": "LEAF",
+    "maxHP": 24,
+    "difficulty": "EASY",
+    "moves": [
+      { "name": "Vine Tap", "power": 6, "category": "QUICK", "element": "LEAF" }
+    ]
+  },
+  {
+    "name": "Puddle Pup",
+    "type": "WATER",
+    "maxHP": 30,
+    "difficulty": "EASY",
+    "moves": [
+      { "name": "Splash", "power": 7, "category": "QUICK", "element": "WATER" }
+    ]
+  },
+  {
+    "name": "Ember Kit",
+    "type": "FIRE",
+    "maxHP": 36,
+    "difficulty": "MEDIUM",
+    "moves": [
+      { "name": "Ember", "power": 9, "category": "QUICK", "element": "FIRE" }
+    ]
+  },
+  {
+    "name": "Tide Warden",
+    "type": "WATER",
+    "maxHP": 44,
+    "difficulty": "MEDIUM",
+    "moves": [
+      { "name": "Undertow", "power": 11, "category": "HEAVY", "element": "WATER" }
+    ]
+  },
+  {
+    "name": "Thorn Elder",
+    "type": "LEAF",
+    "maxHP": 56,
+    "difficulty": "HARD",
+    "moves": [
+      { "name": "Bramble", "power": 13, "category": "HEAVY", "element": "LEAF" }
+    ]
+  },
+  {
+    "name": "Cinder Drake",
+    "type": "FIRE",
+    "maxHP": 60,
+    "difficulty": "HARD",
+    "moves": [
+      { "name": "Flame Lash", "power": 14, "category": "HEAVY", "element": "FIRE" }
+    ]
+  }
+]
